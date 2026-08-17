@@ -1,0 +1,47 @@
+{
+  "name": "opticpic",
+  "version": "1.0.2",
+  "description": "A pre-build CLI tool to optimize images and generate TypeScript metadata.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "opticpic": "./dist/cli.js"
+  },
+  "scripts": {
+    "dev": "tsup --watch",
+    "build": "tsup",
+    "test": "vitest",
+    "start": "node ./dist/cli.js"
+  },
+  "keywords": [
+    "image",
+    "optimizer",
+    "cli",
+    "nextjs",
+    "vite",
+    "react",
+    "webp",
+    "avif",
+    "lqip",
+    "blur",
+    "placeholder",
+    "typescript"
+  ],
+  "author": "a00-00a",
+  "license": "MIT",
+  "dependencies": {
+    "cac": "^7.0.0",
+    "sharp": "^0.35.3",
+    "unconfig": "^7.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "tsup": "^8.5.1",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.10"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
